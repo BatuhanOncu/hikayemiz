@@ -5,7 +5,7 @@
   Birden fazla fotoğraf için: fotograflar: ["assets/photos/1.jpg", "assets/photos/2.jpg"]
 */
 const SITE = {
-  kapakFotografi: "", // örn. "assets/photos/kapak.jpg"
+  kapakFotografi: "assets/photos/ilk_gun.jpg", // örn. "assets/photos/kapak.jpg"
   mektup: "Bazen bir insan bütün günleri güzelleştirebilir. Sen benim için tam da busun. Birlikte yaşayacağımız nice güzel anıya, kahkahaya ve küçük mutluluğa… İyi ki hayatımdasın. ♡",
   anilar: [
     {
