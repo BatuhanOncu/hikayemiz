@@ -21,7 +21,7 @@ const SITE = {
       baslik: "İlk uzun yürüyüşümüz",
       aciklama: "Gittiğimiz yerden çok, yan yana olmamızın güzel olduğu günlerden biri. Buraya kendi anınızı yaz.",
       etiket: "BİRLİKTE",
-      fotograflar: []
+      fotograflar: ["assets/photos/dragos_sahil.jpg"]
     },
     {
       tarih: "2026-07-05",
