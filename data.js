@@ -13,7 +13,7 @@ const SITE = {
       baslik: "Her şeyin başladığı gün",
       aciklama: "O günü hiç unutmak istemiyorum. Buraya ilk tanıştığınız veya özel bir gününüzün hikâyesini yazabilirsin.",
       etiket: "İLK SAYFAMIZ",
-      fotograflar: [] // örn: ["assets/photos/ilk-gun.jpg"]
+      fotograflar: [dragos_sahil] // örn: ["assets/photos/ilk-gun.jpg"]
     },
     {
       tarih: "2026-04-19",
