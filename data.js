@@ -42,7 +42,16 @@ const SITE = {
     {
       tarih: "2026-09-08",
       baslik: "Nostalji Fotoğraflar",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/8_Eylül_2026_1.jpg",
+        "assets/photos/8_Eylül_2026_2.jpg",
+        "assets/photos/8_Eylül_2026_3.jpg",
+        "assets/photos/8_Eylül_2026_4.jpg",
+        "assets/photos/8_Eylül_2026_5.jpg",
+        "assets/photos/8_Eylül_2026_6.png",
+        "assets/photos/8_Eylül_2026_7.png",
+        "assets/photos/8_Eylül_2026_8.png"
+      ]
     },
     {
       tarih: "2026-06-11",
