@@ -9,32 +9,113 @@ const SITE = {
   mektup: "Bazen bir insan bütün günleri güzelleştirebilir. Sen benim için tam da busun. Birlikte yaşayacağımız nice güzel anıya, kahkahaya ve küçük mutluluğa… İyi ki hayatımdasın. ♡",
   anilar: [
     {
-      tarih: "2026-02-14",
-      baslik: "Her şeyin başladığı gün",
-      aciklama: "O günü hiç unutmak istemiyorum. Buraya ilk tanıştığınız veya özel bir gününüzün hikâyesini yazabilirsin.",
-      etiket: "İLK SAYFAMIZ",
-      fotograflar: ["assets/photos/ilk_gun.jpg"] 
-      // örn: ["assets/photos/ilk-gun.jpg"]
-    },
-    {
-      tarih: "2026-04-19",
-      baslik: "İlk uzun yürüyüşümüz",
-      aciklama: "Gittiğimiz yerden çok, yan yana olmamızın güzel olduğu günlerden biri. Buraya kendi anınızı yaz.",
-      etiket: "BİRLİKTE",
-      fotograflar: ["assets/photos/ilk_gun.jpg"]
-    },
-    {
-      tarih: "2026-07-05",
-      baslik: "O güzel yaz günü",
-      aciklama: "Kahkahalar, uzun sohbetler ve bir sürü fotoğraf… Bu bölümü dilediğin kadar fotoğrafla doldurabilirsin.",
-      etiket: "GÜZEL BİR GÜN",
+      tarih: "2026-10-01",
+      baslik: "İlk Görüntülü Görüşme",
       fotograflar: []
     },
     {
-      tarih: "2026-10-12",
-      baslik: "En sevdiğim anlardan biri",
-      aciklama: "Bazen en sıradan anlar bile en güzel anılarımıza dönüşür. İyi ki seninle yaşadım.",
-      etiket: "İYİ Kİ",
+      tarih: "2026-11-01",
+      baslik: "Costiera Pizza-Starbucks",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-12-06",
+      baslik: "VR-Burger Yiyelim-Kırmızıların İçinde Güzel",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-06-07",
+      baslik: "İlk Buluşma",
+      fotograflar: ["assets/photos/ilk_gun.jpg"]
+    },
+    {
+      tarih: "2026-09-08",
+      baslik: "Nostalji Fotoğraflar",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-06-11",
+      baslik: "İlk Anlık",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-07-12",
+      baslik: "Dolmabahçe Sarayı-Kumpir-En Yorucu Gün",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-06-14",
+      baslik: "Moda İskelesi",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-08-16",
+      baslik: "Eminönü-Kadıköy",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-09-16",
+      baslik: "Balımın Bebekleri",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-11-18",
+      baslik: "İlk Kuzen Tanışması-Dragos Sahil",
+      fotograflar: ["assets/photos/dragos_sahil.jpg"]
+    },
+    {
+      tarih: "2026-09-19",
+      baslik: "Moda Sahili",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-07-19",
+      baslik: "Galataport-İlk Sinema-Ayaklarına Bittiğim",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-06-21",
+      baslik: "Kız Kulesi-Beylerbeyi Sarayı-Acı Köfte",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-08-23",
+      baslik: "İBB Yoğurtçu Parkı",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-11-23",
+      baslik: "Araba",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-09-26",
+      baslik: "Kawaii Japon Tatlıcısı",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-07-26",
+      baslik: "Gönül Alma Çabaları-İlk Lego",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-06-28",
+      baslik: "İlk O An",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-08-29",
+      baslik: "Köye Gidiş",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-10-29",
+      baslik: "Barış Manço Kültür Evi",
+      fotograflar: []
+    },
+    {
+      tarih: "2026-11-29",
+      baslik: "Açlık Oyunları-Bowling-Bilardo",
       fotograflar: []
     }
   ]

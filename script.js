@@ -40,7 +40,9 @@ for (const memory of events){
   }
   visual.prepend(photo);
   const copy=el('div','memory-copy');
-  copy.append(el('div','date',formatDate(memory.tarih)),el('h3',null,memory.baslik),el('p',null,memory.aciklama),el('span','tag',memory.etiket||'BİR ANI'));
+  copy.append(el('div','date',formatDate(memory.tarih)),el('h3',null,memory.baslik));
+  if(memory.aciklama)copy.append(el('p',null,memory.aciklama));
+  copy.append(el('span','tag',memory.etiket||'BİR ANI'));
   article.append(visual,copy);timeline.append(article);
   for(const path of photos) allPhotos.push({path,title:memory.baslik,date:formatDate(memory.tarih)});
 }
