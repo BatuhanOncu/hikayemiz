@@ -21,7 +21,12 @@ const SITE = {
     {
       tarih: "2026-12-06",
       baslik: "VR-Burger Yiyelim-Kırmızıların İçinde Güzel",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/6_Aralik_2026_1.jpg",
+        "assets/photos/6_Aralik_2026_2.jpg",
+        "assets/photos/6_Aralik_2026_3.jpg",
+        "assets/photos/6_Aralik_2026_4.jpg"
+      ]
     },
     {
       tarih: "2026-06-07",
