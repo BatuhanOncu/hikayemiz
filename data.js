@@ -56,7 +56,7 @@ const SITE = {
     {
       tarih: "2026-06-11",
       baslik: "İlk Anlık",
-      fotograflar: []
+      fotograflar: ["assets/photos/11_Haziran_2026_1.jpg"]
     },
     {
       tarih: "2026-07-12",
