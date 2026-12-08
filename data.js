@@ -81,7 +81,10 @@ const SITE = {
     {
       tarih: "2026-08-16",
       baslik: "Eminönü-Kadıköy",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/16_Agustos_2026_1.jpg",
+        "assets/photos/16_Agustos_2026_2.jpg"
+      ]
     },
     {
       tarih: "2026-09-16",
@@ -91,7 +94,15 @@ const SITE = {
     {
       tarih: "2026-11-18",
       baslik: "İlk Kuzen Tanışması-Dragos Sahil",
-      fotograflar: ["assets/photos/dragos_sahil.jpg", "assets/photos/dragos_sahil1.jpg"]
+      fotograflar: [
+        "assets/photos/18_Kasim_2026_1.jpg",
+        "assets/photos/18_Kasim_2026_2.jpg",
+        "assets/photos/18_Kasim_2026_3.jpg",
+        "assets/photos/18_Kasim_2026_4.jpg",
+        "assets/photos/18_Kasim_2026_5.jpg",
+        "assets/photos/18_Kasim_2026_6.jpg",
+        "assets/photos/18_Kasim_2026_7.jpg"
+      ]
     },
     {
       tarih: "2026-09-19",
