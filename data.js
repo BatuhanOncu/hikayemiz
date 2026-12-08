@@ -25,7 +25,9 @@ const SITE = {
         "assets/photos/6_Aralik_2026_1.jpg",
         "assets/photos/6_Aralik_2026_2.jpg",
         "assets/photos/6_Aralik_2026_3.jpg",
-        "assets/photos/6_Aralik_2026_4.jpg"
+        "assets/photos/6_Aralik_2026_4.jpg",
+        "assets/photos/6_Aralik_2026_5.jpg",
+        "assets/photos/6_Aralik_2026_6.jpg"
       ]
     },
     {
