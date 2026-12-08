@@ -5,7 +5,7 @@
   Birden fazla fotoğraf için: fotograflar: ["assets/photos/1.jpg", "assets/photos/2.jpg"]
 */
 const SITE = {
-  kapakFotografi: "assets/photos/ilk_gun.jpg", // örn. "assets/photos/kapak.jpg"
+  kapakFotografi: "assets/photos/7_Haziran_2026_3.jpg", // örn. "assets/photos/kapak.jpg"
   mektup: "Bazen bir insan bütün günleri güzelleştirebilir. Sen benim için tam da busun. Birlikte yaşayacağımız nice güzel anıya, kahkahaya ve küçük mutluluğa… İyi ki hayatımdasın. ♡",
   anilar: [
     {
@@ -33,7 +33,11 @@ const SITE = {
     {
       tarih: "2026-06-07",
       baslik: "İlk Buluşma",
-      fotograflar: ["assets/photos/ilk_gun.jpg"]
+      fotograflar: [
+        "assets/photos/7_Haziran_2026_1.jpg",
+        "assets/photos/7_Haziran_2026_2.jpg",
+        "assets/photos/7_Haziran_2026_3.jpg"
+      ]
     },
     {
       tarih: "2026-09-08",
