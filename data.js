@@ -129,7 +129,18 @@ const SITE = {
     {
       tarih: "2026-07-19",
       baslik: "Galataport-İlk Sinema-Ayaklarına Bittiğim",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/19_Temmuz_2026_1.jpg",
+        "assets/photos/19_Temmuz_2026_2.jpg",
+        "assets/photos/19_Temmuz_2026_3.jpg",
+        "assets/photos/19_Temmuz_2026_4.jpg",
+        "assets/photos/19_Temmuz_2026_5.jpg",
+        "assets/photos/19_Temmuz_2026_6.jpg",
+        "assets/photos/19_Temmuz_2026_7.jpg",
+        "assets/photos/19_Temmuz_2026_8.jpg",
+        "assets/photos/19_Temmuz_2026_9.jpg",
+        "assets/photos/19_Temmuz_2026_10.jpg"
+      ]
     },
     {
       tarih: "2026-06-21",
