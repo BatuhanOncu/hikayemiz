@@ -11,12 +11,12 @@ const SITE = {
     {
       tarih: "2026-10-01",
       baslik: "İlk Görüntülü Görüşme",
-      fotograflar: []
+      fotograflar: ["assets/photos/1_Ekim_2026.jpg"]
     },
     {
       tarih: "2026-11-01",
       baslik: "Costiera Pizza-Starbucks",
-      fotograflar: []
+      fotograflar: ["assets/photos/1_Kasım_2026_1.jpg", "assets/photos/1_Kasım_2026_2.jpg"]
     },
     {
       tarih: "2026-12-06",
