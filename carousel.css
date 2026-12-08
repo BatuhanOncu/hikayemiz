@@ -1,0 +1,82 @@
+.photo-stage {
+  position: relative;
+  width: min(360px, 100%);
+  height: 290px;
+}
+
+.photo-stage .photo-tile {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-peek {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  width: calc(100% - 12px);
+  height: calc(100% - 10px);
+  padding: 9px 9px 22px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  opacity: .48;
+  pointer-events: none;
+  transform: translate(calc(-50% + 24px), calc(-50% - 3px)) rotate(5deg);
+}
+
+.photo-peek img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory:nth-child(even) .photo-peek {
+  transform: translate(calc(-50% - 24px), calc(-50% - 3px)) rotate(-5deg);
+}
+
+.photo-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: rgba(255, 253, 250, .9);
+  color: var(--ink);
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.photo-nav:hover {
+  background: var(--paper);
+  color: var(--rose);
+}
+
+.photo-prev {
+  left: 10px;
+}
+
+.photo-next {
+  right: 10px;
+}
+
+.photo-stack-badge {
+  z-index: 4;
+}
+
+@media(max-width:680px) {
+  .photo-stage {
+    width: min(300px, 95%);
+    height: 245px;
+  }
+}

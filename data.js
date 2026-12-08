@@ -61,7 +61,7 @@ const SITE = {
     {
       tarih: "2026-11-18",
       baslik: "İlk Kuzen Tanışması-Dragos Sahil",
-      fotograflar: ["assets/photos/dragos_sahil.jpg"]
+      fotograflar: ["assets/photos/dragos_sahil.jpg", "assets/photos/dragos_sahil1.jpg"]
     },
     {
       tarih: "2026-09-19",

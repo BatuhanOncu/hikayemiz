@@ -28,17 +28,53 @@ for (const memory of events){
   const photos=(memory.fotograflar||[]).filter(Boolean);
   const article=el('article','memory');
   const visual=el('div','memory-visual');
+  const stage=el('div','photo-stage');
   const photo=el('div','photo-tile');
   if(photos.length){
-    const img=el('img'); img.src=photos[0]; img.alt=memory.baslik; img.loading='lazy';
+    let currentPhoto=0;
+    const img=el('img'); img.alt=memory.baslik; img.loading='lazy';
+    const peek=el('div','photo-peek');
+    const peekImg=el('img'); peekImg.alt=''; peekImg.loading='lazy';
+    peek.append(peekImg);
     photo.append(img); photo.setAttribute('role','button'); photo.tabIndex=0;
-    photo.addEventListener('click',()=>showPhoto(photos[0],memory.baslik));
-    photo.addEventListener('keydown',e=>{if(e.key==='Enter')showPhoto(photos[0],memory.baslik)});
-    if(photos.length>1)visual.append(el('div','photo-stack-badge',`${photos.length} fotoğraf ♡`));
+    photo.setAttribute('aria-label',`${memory.baslik} fotoğrafını büyüt`);
+    const badge=el('div','photo-stack-badge');
+    const updatePhoto=()=>{
+      img.src=photos[currentPhoto];
+      img.alt=`${memory.baslik} (${currentPhoto+1}/${photos.length})`;
+      photo.setAttribute('aria-label',`${memory.baslik} fotoğrafı ${currentPhoto+1}/${photos.length}, büyüt`);
+      if(photos.length>1){
+        peekImg.src=photos[(currentPhoto+1)%photos.length];
+        badge.textContent=`${currentPhoto+1} / ${photos.length} fotoğraf ♡`;
+      }
+    };
+    const openCurrentPhoto=()=>showPhoto(photos[currentPhoto],memory.baslik);
+    photo.addEventListener('click',openCurrentPhoto);
+    photo.addEventListener('keydown',e=>{
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();openCurrentPhoto()}
+    });
+    if(photos.length>1){
+      stage.append(peek);
+      const previous=el('button','photo-nav photo-prev','‹');
+      previous.type='button'; previous.setAttribute('aria-label',`${memory.baslik}: önceki fotoğraf`);
+      previous.addEventListener('click',()=>{
+        currentPhoto=(currentPhoto-1+photos.length)%photos.length;
+        updatePhoto();
+      });
+      const next=el('button','photo-nav photo-next','›');
+      next.type='button'; next.setAttribute('aria-label',`${memory.baslik}: sonraki fotoğraf`);
+      next.addEventListener('click',()=>{
+        currentPhoto=(currentPhoto+1)%photos.length;
+        updatePhoto();
+      });
+      stage.append(previous,next,badge);
+    }
+    updatePhoto();
   }else{
     const empty=el('div','photo-empty');empty.append(el('div','heart','♡'),el('span',null,'FOTOĞRAF EKLENECEK'));photo.append(empty);
   }
-  visual.prepend(photo);
+  stage.append(photo);
+  visual.append(stage);
   const copy=el('div','memory-copy');
   copy.append(el('div','date',formatDate(memory.tarih)),el('h3',null,memory.baslik));
   if(memory.aciklama)copy.append(el('p',null,memory.aciklama));
