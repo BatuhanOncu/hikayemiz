@@ -4,6 +4,11 @@ const gallery = document.getElementById('galleryGrid');
 const modal = document.getElementById('photoModal');
 const modalImg = document.getElementById('modalImage');
 const modalCaption = document.getElementById('modalCaption');
+const modalPrev = document.getElementById('modalPrev');
+const modalNext = document.getElementById('modalNext');
+let modalPhotos=[];
+let currentModalPhoto=0;
+let modalTitle='';
 const formatDate = (s) => {
   const [y, m, d] = s.split('-').map(Number);
   if (!y || !m || !d) return s;
@@ -15,11 +20,38 @@ function el(tag, cls, text) {
   if(text!==undefined) element.textContent=text;
   return element;
 }
-function showPhoto(path, caption){
-  if(!path) return;
-  modalImg.src=path; modalCaption.textContent=caption;
+function renderModalPhoto(){
+  const path=modalPhotos[currentModalPhoto];
+  if(!path)return;
+  modalImg.src=path;
+  modalImg.alt=modalTitle;
+  modalCaption.textContent=modalPhotos.length>1
+    ? `${modalTitle} (${currentModalPhoto+1}/${modalPhotos.length})`
+    : modalTitle;
+  modalPrev.hidden=modalPhotos.length<2;
+  modalNext.hidden=modalPhotos.length<2;
+}
+function showPhoto(photos,index,caption){
+  if(!photos[index])return;
+  modalPhotos=photos;
+  currentModalPhoto=index;
+  modalTitle=caption;
+  renderModalPhoto();
   if(typeof modal.showModal==='function') modal.showModal();
 }
+modalPrev.addEventListener('click',()=>{
+  currentModalPhoto=(currentModalPhoto-1+modalPhotos.length)%modalPhotos.length;
+  renderModalPhoto();
+});
+modalNext.addEventListener('click',()=>{
+  currentModalPhoto=(currentModalPhoto+1)%modalPhotos.length;
+  renderModalPhoto();
+});
+document.addEventListener('keydown',e=>{
+  if(!modal.open||modalPhotos.length<2)return;
+  if(e.key==='ArrowLeft')modalPrev.click();
+  if(e.key==='ArrowRight')modalNext.click();
+});
 document.getElementById('closeModal').addEventListener('click',()=>modal.close());
 modal.addEventListener('click',e=>{if(e.target===modal) modal.close()});
 const events = (Array.isArray(SITE.anilar) ? SITE.anilar : []).slice().sort((a,b)=>a.tarih.localeCompare(b.tarih));
@@ -48,7 +80,7 @@ for (const memory of events){
         badge.textContent=`${currentPhoto+1} / ${photos.length} fotoğraf ♡`;
       }
     };
-    const openCurrentPhoto=()=>showPhoto(photos[currentPhoto],memory.baslik);
+    const openCurrentPhoto=()=>showPhoto(photos,currentPhoto,memory.baslik);
     photo.addEventListener('click',openCurrentPhoto);
     photo.addEventListener('keydown',e=>{
       if(e.key==='Enter'||e.key===' '){e.preventDefault();openCurrentPhoto()}
@@ -80,7 +112,9 @@ for (const memory of events){
   if(memory.aciklama)copy.append(el('p',null,memory.aciklama));
   copy.append(el('span','tag',memory.etiket||'BİR ANI'));
   article.append(visual,copy);timeline.append(article);
-  for(const path of photos) allPhotos.push({path,title:memory.baslik,date:formatDate(memory.tarih)});
+  photos.forEach((path,index)=>allPhotos.push({
+    path,title:memory.baslik,date:formatDate(memory.tarih),photos,index
+  }));
 }
 if(!events.length)timeline.append(el('p',null,'İlk anınızı data.js dosyasına ekleyebilirsiniz.'));
 const previews=allPhotos.slice(0,8);
@@ -88,7 +122,7 @@ if(previews.length){
   for(const p of previews){
     const card=el('button','gallery-card');card.type='button';
     const block=el('div','gallery-photo');const img=el('img');img.src=p.path;img.alt=p.title;img.loading='lazy';block.append(img);
-    card.append(block,el('strong',null,p.title),el('small',null,p.date));card.addEventListener('click',()=>showPhoto(p.path,p.title));gallery.append(card);
+    card.append(block,el('strong',null,p.title),el('small',null,p.date));card.addEventListener('click',()=>showPhoto(p.photos,p.index,p.title));gallery.append(card);
   }
 }else{
   ['İlk fotoğrafımız','O güzel gün','Birlikte güldük','En sevdiğim kare'].forEach((title,i)=>{

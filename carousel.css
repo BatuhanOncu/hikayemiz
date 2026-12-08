@@ -74,6 +74,20 @@
   z-index: 4;
 }
 
+.modal-photo-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.photo-modal .modal-nav {
+  top: 50%;
+}
+
+.photo-modal .modal-nav[hidden] {
+  display: none;
+}
+
 @media(max-width:680px) {
   .photo-stage {
     width: min(300px, 95%);

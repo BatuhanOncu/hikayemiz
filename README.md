@@ -23,7 +23,7 @@ Bu site GitHub Pages üzerinde çalışır. Kurulum, veritabanı veya sunucu ger
 
 Yeni anı eklemek için bu bloğu `anilar` dizisine virgülle ayırarak kopyalayabilirsiniz. Tarihe göre otomatik sıralanır. Galeri, yüklediğiniz fotoğraflardan otomatik oluşur. Fotoğraflara tıklanınca büyür. Ana sayfada fotoğraf yoksa güzel bir yer tutucu görünür.
 
-Bir anıya birden fazla fotoğraf ekleyebilirsiniz. Anı kartındaki oklarla fotoğraflar arasında geçiş yapılır; sıradaki fotoğraf arkada hafif soluk görünür.
+Bir anıya birden fazla fotoğraf ekleyebilirsiniz. Anı kartındaki oklarla fotoğraflar arasında geçiş yapılır; sıradaki fotoğraf arkada hafif soluk görünür. Fotoğrafı büyütünce de oklarla veya klavyedeki sağ-sol tuşlarıyla geçiş yapabilirsiniz.
 
 **Dikkat:** GitHub Pages statik bir sitedir. Ziyaretçilerin siteden seçtiği fotoğrafları sunucuda saklayan bir yükleme sistemi yoktur. Fotoğrafları GitHub deposuna ekleyip değişiklikleri kaydetmek gerekir. `assets/photos` ve `data.js` dosyalarını GitHub.com üzerinden de düzenleyebilirsiniz.
 
