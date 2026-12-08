@@ -61,12 +61,22 @@ const SITE = {
     {
       tarih: "2026-07-12",
       baslik: "Dolmabahçe Sarayı-Kumpir-En Yorucu Gün",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/12_Temmuz_2026_1.jpg",
+        "assets/photos/12_Temmuz_2026_2.jpg",
+        "assets/photos/12_Temmuz_2026_3.jpg",
+        "assets/photos/12_Temmuz_2026_4.jpg",
+        "assets/photos/12_Temmuz_2026_5.jpg",
+        "assets/photos/12_Temmuz_2026_6.jpg"
+      ]
     },
     {
       tarih: "2026-06-14",
       baslik: "Moda İskelesi",
-      fotograflar: []
+      fotograflar: [
+        "assets/photos/14_Haziran_2026_1.jpg",
+        "assets/photos/14_Haziran_2026_2.jpg"
+      ]
     },
     {
       tarih: "2026-08-16",
